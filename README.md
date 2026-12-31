@@ -45,7 +45,7 @@ An interactive Excel dashboard that analyses internet sales for Adventure Works 
 
 | File | Contents |
 |---|---|
-| `GROUPPROJECT_ADV.EXCEL_FINAL.xlsx` | Final workbook with the analysis and dashboard |
+| `AdventureWorks_Sales_Dashboard.xlsx` | Final workbook with the analysis and dashboard |
 | `FactInternetSales.xlsx`, `Fact_Internet_Sales_New.xlsx` | Sales transactions |
 | `Dimcustomer.xlsx` | Customers |
 | `DimProduct.xlsx`, `DimProductCategory.xlsx`, `DimProductSubCategory.xlsx` | Products |
@@ -53,7 +53,7 @@ An interactive Excel dashboard that analyses internet sales for Adventure Works 
 
 ## How to open it
 
-1. Download `GROUPPROJECT_ADV.EXCEL_FINAL.xlsx` (about 30 MB). GitHub can't preview a file this large.
+1. Download `AdventureWorks_Sales_Dashboard.xlsx` (about 30 MB). GitHub can't preview a file this large.
 2. Open it in desktop Excel for Windows.
 3. Go to the **Sales Performance Dashboard** sheet and use the slicers to filter.
 
