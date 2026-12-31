@@ -1,0 +1,13 @@
+# Temporary Office and system files
+~$*
+*.tmp
+desktop.ini
+Thumbs.db
+
+# Earlier version and backup of the workbook
+GROUPPROJECT_EXCEL_Adventureworkscycles.xlsx
+*_BACKUP.xlsx
+
+# Internship brief and question sheet
+Adventure details.docx
+Questinaires.xlsx
