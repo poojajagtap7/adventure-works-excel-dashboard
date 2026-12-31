@@ -4,6 +4,10 @@
 
 An interactive Excel dashboard that analyses internet sales for Adventure Works Cycles, a fictional bicycle manufacturer. It covers 60,398 sales lines from 29 December 2010 to 28 January 2014, and was built as a group internship project.
 
+## Dashboard
+
+![Sales Performance Dashboard with KPI cards, charts and slicers](Dashboard.png)
+
 ## Key results
 
 | Total sales | Production cost | Profit | Profit margin |
@@ -49,7 +53,7 @@ An interactive Excel dashboard that analyses internet sales for Adventure Works 
 
 ## How to open it
 
-1. Download `GROUPPROJECT_ADV.EXCEL_FINAL.xlsx` (about 40 MB). GitHub can't preview a file this large.
+1. Download `GROUPPROJECT_ADV.EXCEL_FINAL.xlsx` (about 30 MB). GitHub can't preview a file this large.
 2. Open it in desktop Excel for Windows.
 3. Go to the **Sales Performance Dashboard** sheet and use the slicers to filter.
 
